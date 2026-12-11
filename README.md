@@ -18,11 +18,10 @@ and building practical solutions to real-world problems.
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech student at **SR University**
-- 📊 Interested in **Data Analytics & Business Intelligence**
-- 🐍 Working with **Python, Pandas and NumPy**
-- 🗄️ Working with **SQL**
+- 📊 Interested in **Data Analytics & Artifical Intelligence**
+- 🐍 Working with **Python**
+- 🗄️ Working with **Python,SQL**
 - 🤖 Interested in **Machine Learning & Artificial Intelligence**
-- 📈 Building dashboards using **Power BI**
 - 🧠 Practicing Data Structures and Problem Solving
 - 🚀 Looking for internships and entry-level opportunities
 
@@ -33,8 +32,6 @@ and building practical solutions to real-world problems.
 ### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
 
